@@ -1,22 +1,16 @@
 #include <stdio.h>
 
 int main() {
-    int num;
-    float percentage_student;
-    char word;
-    const int NUMBER = 100;
-
-    printf("Enter the num : ");
-    scanf("%d", &num);
-    printf("Enter the percentage : ");
-    scanf("%f", &percentage_student);
-    printf("Enter the word : ");
-    scanf(" %c ", &word);
-
-    printf("\n----Results----\n");
-    printf("The constant number is : %d\n", NUMBER);
-    printf("The number is : %d\n", num);
-    printf("The percentage is : %.2f\n", percentage_student);
-    printf("The Character is : %c\n", word);
+    char name[50];
+    int age;
+    float m1, m2, m3;
+    printf("Enter name: ");
+    scanf(" %[^\n]", name);
+    printf("Enter age: ");
+    scanf("%d", &age);
+    printf("Enter marks in 3 subjects: ");
+    scanf("%f %f %f", &m1, &m2, &m3);
+    printf("\n--- Student Details ---\n");
+    printf("Name: %s\nAge: %d\nMarks: %.2f, %.2f, %.2f\n", name, age, m1, m2, m3);
     return 0;
 }
